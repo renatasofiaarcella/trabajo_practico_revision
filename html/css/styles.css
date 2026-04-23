@@ -1,0 +1,233 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+  background-color: #ffffff;
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+
+}
+
+
+
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+nav ul {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+
+.logo {
+    width: 100px;
+}
+
+
+ul {
+  color: black;
+  font-weight: 700;
+}
+
+nav ul li a {
+  display: inline-block;
+  padding: 5px 1px;
+  border-radius: 10px;
+  background: 
+    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+    url("imgenes/pexels-krakograff-textures-124842124-11739963.jpg");
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  transform: scale(1.05);
+}
+h1 {
+  color: black;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 2px;
+  text-align: left;
+
+  margin-top: 80px;   /* 👈 ESTO ES LO QUE TE FALTA */
+  margin-bottom: 2rem;
+
+  padding: 0 30px;
+}
+
+body {
+  min-height: 100vh;
+  background: 
+    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+    url("imgenes/pexels-krakograff-textures-124842124-11739963.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+
+
+.carousel{
+    margin-top: 30px; 
+    padding: 0 5rem;
+}
+
+.carousel-item img{
+  height: 90vh;        /* altura del carrusel */
+  width: 100%;
+  object-fit: cover;   /* 👈 CLAVE */
+}
+.carousel-caption{
+    background-color: rgba(0.1, 0.1, 0.1, 0.5);
+}
+
+.carousel button{
+    background: rgb(14, 14, 14);
+    height: 40px;
+    width: auto;
+    margin: auto;
+}
+
+
+
+
+
+
+iframe {
+  display: block;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.titles {
+  display: flex;
+  flex-direction:column ;
+  margin-top: 30px;
+}
+
+
+
+h2{
+  color: black;
+  font-family: 'Poppins', sans-serif;
+
+  font-size: 1.5em;
+  /* 50% más grande */
+  font-weight: 600;
+  /* más grueso */
+  letter-spacing: 2px;
+
+  text-align: left;
+  /* centra el texto */
+  margin-bottom: 2rem;
+
+}
+
+p {
+  color: rgb(10, 1, 1);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1em;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-align: left;
+  
+  padding-left: 2rem; /* 👈 CLAVE */
+  margin-top: 0;
+  /*margin: 2 rem 0 *//*margencito*/
+}
+
+.contenedor-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.card-evento {
+  background: white;
+  width: 260px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+  padding: 20px
+}
+
+.card-evento:hover {
+  transform: translateY(-10px);
+}
+
+.card-evento img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-evento h3 {
+  margin: 10px 0 5px;
+}
+
+.card-evento p {
+  margin-bottom: 15px;
+  font-size: 0.9em;
+}
+
+
+.entradas-img {
+
+  width: 100%;
+  height: auto;
+  
+  
+
+}
+
+nav ul {
+  display: flex;
+  justify-content: left;
+  /* centra el menú */
+  gap: 15px;
+  /* espacio entre items */
+  list-style: none;
+  /* saca los puntitos */
+  padding: 0;
+}
+
+.auspiciantes {
+  width: 120px;
+  height: auto;
+  margin: 0 10px;
+  margin-bottom: 100px;
+  text-align: center;
+  
+}
+
+
+
+.sponsors  {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* 👈 CLAVE */
+  gap: 20px;
+}
+
+
+footer{
+  text-align: center;
+}

@@ -1,0 +1,56 @@
+main {
+  padding: 40px 5rem; /* 🔥 mismo lateral que usás en entradas */
+}
+/* TITULO */
+main h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+
+/* SECCION */
+.seccion-acerca {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* BLOQUE TEXTO + IMAGEN */
+.texto {
+  display: flex;
+  align-items: left;
+  gap: 30px;
+}
+
+/* PRIMER PÁRRAFO */
+.texto p {
+  flex: 1;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* IMAGEN */
+.acerca {
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.15);
+}
+
+/* SEGUNDO PÁRRAFO (el de abajo) */
+.seccion-acerca > p {
+  line-height: 1.6;
+  color: #070707;
+  max-width: 800px;
+}
+
+/* LINK */
+a {
+  color: #0077ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}

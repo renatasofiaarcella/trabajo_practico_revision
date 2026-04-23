@@ -1,0 +1,48 @@
+.formulario {
+  margin: 40px auto;   /* centra */
+  background: white;
+  padding: 40px;       /* más aire */
+  width: 100%;
+  max-width: 500px;    /* tamaño pro */
+  text-align: center;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  
+}
+.formulario input,
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.contenedor-formulario{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px
+}
+/* botón */
+.formulario button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #e4dedb, #ebf0b4);
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* efecto hover */
+.formulario button:hover {
+  transform: scale(1.05);
+}
+
+
+footer{
+  text-align: center;
+}
+
